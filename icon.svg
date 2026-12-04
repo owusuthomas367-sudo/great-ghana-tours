@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="28" fill="#075b45"/><circle cx="64" cy="64" r="43" fill="none" stroke="#e8b84d" stroke-width="5"/><text x="64" y="83" text-anchor="middle" font-family="Georgia,serif" font-size="62" fill="white">G</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="90" fill="#075b45"/>
+  <circle cx="256" cy="190" r="110" fill="#d9a441"/>
+  <path d="M256 95 L280 165 L355 165 L295 210 L318 285 L256 240 L194 285 L217 210 L157 165 L232 165 Z" fill="#fff4d6"/>
+  <path d="M90 355 Q256 290 422 355 L422 410 Q256 350 90 410 Z" fill="#d9a441"/>
+  <text x="256" y="465" text-anchor="middle" font-size="42" font-weight="bold" fill="white" font-family="Arial">GHANA</text>
+</svg>
