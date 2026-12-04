@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#075b45">
+  <meta name="description" content="Discover Ghana with Great Ghana Tours. Explore destinations and request unforgettable tours.">
+  <title>Great Ghana Tours | Discover Ghana</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">G</span><span>GREAT GHANA <b>TOURS</b></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="nav"><a href="#destinations">Destinations</a><a href="#packages">Tour packages</a><a href="#about">About</a><a class="nav-cta" href="#booking">Book a tour</a></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow">YOUR GHANA. YOUR ADVENTURE.</p>
+      <h1>Discover the soul<br>of <em>Ghana.</em></h1>
+      <p class="hero-copy">From powerful history to breathtaking nature and vibrant culture, let’s make your Ghana journey unforgettable.</p>
+      <div class="hero-actions"><a class="btn btn-gold" href="#packages">Explore tours</a><a class="btn btn-outline" href="#destinations">Discover Ghana</a></div>
+      <div class="hero-note">CULTURE · NATURE · HISTORY · ADVENTURE</div>
+    </div>
+  </section>
+
+  <section class="trust-strip"><div><strong>Authentic experiences</strong><span>Discover Ghana beyond the ordinary</span></div><div><strong>Local connections</strong><span>Explore with local knowledge</span></div><div><strong>Flexible planning</strong><span>Trips shaped around you</span></div></section>
+
+  <section class="section" id="destinations">
+    <div class="section-heading"><div><p class="eyebrow green">EXPLORE THE COUNTRY</p><h2>Places worth the journey</h2></div><p>Explore some of Ghana’s memorable destinations, from the coast to the forest and beyond.</p></div>
+    <div class="destination-grid">
+      <article class="destination-card cape"><div><span class="tag">HISTORY</span><h3>Cape Coast Castle</h3><p>Reflect on Ghana’s history along the Central Region coast.</p></div></article>
+      <article class="destination-card kakum"><div><span class="tag">NATURE</span><h3>Kakum National Park</h3><p>Experience rainforest scenery and the famous canopy walkway.</p></div></article>
+      <article class="destination-card wli"><div><span class="tag">ADVENTURE</span><h3>Wli Waterfalls</h3><p>Enjoy a scenic journey to one of Ghana’s striking waterfalls.</p></div></article>
+      <article class="destination-card accra"><div><span class="tag">CITY & CULTURE</span><h3>Accra</h3><p>Discover markets, food, art, beaches and city life.</p></div></article>
+    </div>
+  </section>
+
+  <section class="package-section" id="packages">
+    <div class="section section-inner">
+      <div class="section-heading"><div><p class="eyebrow">CHOOSE YOUR EXPERIENCE</p><h2>Tour ideas to inspire you</h2></div><p>These are sample experiences. Request a quote for current pricing, availability and a tailored itinerary.</p></div>
+      <div class="package-grid">
+        <article class="package-card"><div class="package-image pkg-history"></div><div class="package-body"><span class="tag dark-tag">HERITAGE</span><h3>Central Region Heritage</h3><p>Explore Cape Coast’s historic landmarks and local culture.</p><ul><li>Suggested full-day experience</li><li>Local guide on request</li><li>Transport quote on request</li></ul><button class="text-button choose-tour" data-tour="Central Region Heritage">Request this tour →</button></div></article>
+        <article class="package-card"><div class="package-image pkg-nature"></div><div class="package-body"><span class="tag dark-tag">NATURE</span><h3>Rainforest & Waterfalls</h3><p>Combine forest scenery, a canopy walk and a waterfall adventure.</p><ul><li>Suggested 1–2 day experience</li><li>Outdoor activity planning</li><li>Guide and transport on request</li></ul><button class="text-button choose-tour" data-tour="Rainforest & Waterfalls">Request this tour →</button></div></article>
+        <article class="package-card"><div class="package-image pkg-city"></div><div class="package-body"><span class="tag dark-tag">CITY DISCOVERY</span><h3>Accra City Experience</h3><p>See key city sights and discover Ghanaian food, art and culture.</p><ul><li>Suggested half or full day</li><li>Flexible stops</li><li>Private group quote available</li></ul><button class="text-button choose-tour" data-tour="Accra City Experience">Request this tour →</button></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section section" id="about"><div class="about-photo"></div><div class="about-copy"><p class="eyebrow green">WELCOME TO GREAT GHANA TOURS</p><h2>See Ghana through a local lens.</h2><p>We help visitors plan meaningful journeys across Ghana. Whether you are visiting for the first time or rediscovering home, tell us what interests you and we’ll help shape your trip.</p><p class="small-muted">Great Ghana Tours is a new tour-service concept. Add your verified business details, guide credentials, policies and confirmed tour rates before accepting paid bookings.</p><a class="btn btn-green" href="#booking">Plan my trip</a></div></section>
+
+  <section class="booking-section" id="booking"><div class="booking-wrap"><div><p class="eyebrow">LET’S PLAN YOUR TRIP</p><h2>Your Ghana adventure<br>starts here.</h2><p>Send a tour request. We’ll need to confirm availability, itinerary and final price with you before payment.</p><div class="booking-points"><span>✓ Local and international visitors</span><span>✓ Private and group enquiries</span><span>✓ Mobile Money and card payment planned</span></div></div>
+  <form id="bookingForm" class="booking-form">
+    <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+    <label>Email address<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+    <label>WhatsApp / phone<input name="phone" required autocomplete="tel" placeholder="+233..."></label>
+    <label>Tour of interest<select name="tour" id="tourSelect" required><option value="">Choose a tour</option><option>Central Region Heritage</option><option>Rainforest & Waterfalls</option><option>Accra City Experience</option><option>Custom Ghana Tour</option></select></label>
+    <div class="form-row"><label>Preferred date<input name="date" type="date" required></label><label>Travellers<input name="people" type="number" min="1" max="50" value="2" required></label></div>
+    <label>Additional details<textarea name="message" rows="3" placeholder="Tell us your interests, arrival details or special requests."></textarea></label>
+    <button class="btn btn-gold full" type="submit">Send tour request</button>
+    <p class="form-note">This sends an enquiry only. No payment is collected on this demo website.</p>
+    <p id="formStatus" class="form-status" role="status"></p>
+  </form></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">G</span><span>GREAT GHANA <b>TOURS</b></span></a><p>Discover Ghana. Create memories.</p><div class="footer-links"><a href="#destinations">Destinations</a><a href="#packages">Tours</a><a href="#booking">Contact / Book</a></div><small>© <span id="year"></span> Great Ghana Tours. All rights reserved.</small></footer>
+<script src="app.js"></script>
+</body>
+</html>
