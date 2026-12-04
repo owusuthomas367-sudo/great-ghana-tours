@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "great-ghana-tours-v1";
+const const CACHE_NAME = "great-ghana-tours-v2";
 
 const FILES_TO_CACHE = [
   "./",
