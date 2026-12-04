@@ -1,0 +1,86 @@
+
+// GREAT GHANA TOURS - MAIN JAVASCRIPT
+
+// Replace this with your WhatsApp Business number.
+// Ghana format: 233 followed by your number.
+const WHATSAPP_NUMBER = "233XXXXXXXXX";
+
+// Mobile navigation
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+if (menuToggle && nav) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+  });
+
+  nav.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+// Automatically display the current year
+const year = document.getElementById("year");
+
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
+
+// Select a tour from the tour package section
+document.querySelectorAll(".choose-tour").forEach(button => {
+  button.addEventListener("click", () => {
+    const tourSelect = document.getElementById("tourSelect");
+
+    if (tourSelect) {
+      tourSelect.value = button.dataset.tour;
+      document.getElementById("booking").scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+  });
+});
+
+// Booking enquiry through WhatsApp
+const bookingForm = document.getElementById("bookingForm");
+
+if (bookingForm) {
+  bookingForm.addEventListener("submit", event => {
+    event.preventDefault();
+
+    if (!bookingForm.reportValidity()) return;
+
+    if (WHATSAPP_NUMBER.includes("X")) {
+      alert("Please add your verified WhatsApp Business number in app.js first.");
+      return;
+    }
+
+    const data = new FormData(bookingForm);
+
+    const message = `
+GREAT GHANA TOURS - NEW TOUR ENQUIRY
+
+Name: ${data.get("name")}
+Email: ${data.get("email")}
+Phone: ${data.get("phone")}
+Tour: ${data.get("tour")}
+Preferred date: ${data.get("date")}
+Travellers: ${data.get("people")}
+Additional details: ${data.get("message")}
+
+Please contact me about this tour.
+    `;
+
+    const whatsappURL =
+      "https://wa.me/" +
+      WHATSAPP_NUMBER +
+      "?text=" +
+      encodeURIComponent(message);
+
+    window.location.href = whatsappURL;
+  });
+}
+
