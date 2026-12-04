@@ -1,0 +1,21 @@
+
+{
+  "id": "/great-ghana-tours/",
+  "name": "Great Ghana Tours",
+  "short_name": "Ghana Tours",
+  "description": "Discover Ghana with Great Ghana Tours. Explore destinations and book memorable experiences.",
+  "start_url": "/great-ghana-tours/",
+  "scope": "/great-ghana-tours/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f5ef",
+  "theme_color": "#075b45",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
