@@ -30,13 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
-const nav = document.getElementById("nav");
 
-if (menuToggle && nav) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = nav.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", isOpen);
-  });
 
   nav.querySelectorAll("a").forEach(link => {
     link.addEventListener("click", () => {
