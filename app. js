@@ -6,7 +6,30 @@
 const WHATSAPP_NUMBER = "233XXXXXXXXX";
 
 // Mobile navigation
-const menuToggle = document.getElementById("menuToggle");
+document.addEventListener("DOMContentLoaded", function () {
+  const menuToggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("nav");
+
+  if (!menuToggle || !nav) {
+    console.error("Mobile menu elements not found");
+    return;
+  }
+
+  menuToggle.addEventListener("click", function () {
+    const isOpen = nav.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+  });
+
+  nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      nav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.textContent = "☰";
+    });
+  });
+});
 const nav = document.getElementById("nav");
 
 if (menuToggle && nav) {
