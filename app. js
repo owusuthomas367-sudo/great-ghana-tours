@@ -29,16 +29,10 @@ document.addEventListener("DOMContentLoaded", function () {
       menuToggle.textContent = "☰";
     });
   });
-});
 
 
-  nav.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-      nav.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
-    });
-  });
-}
+
+  
 
 // Automatically display the current year
 const year = document.getElementById("year");
